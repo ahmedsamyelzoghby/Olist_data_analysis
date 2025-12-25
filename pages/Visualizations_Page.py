@@ -9,7 +9,7 @@ st.title('Visualizations')
 @st.cache_data
 def load_and_prep_data():
     # قراءة البيانات
-    final_df = pd.read_csv(r'clean data\final_df.csv')
+    final_df = pd.read_csv('clean data/final_df.csv')
     date_columns = [
         'order_purchase_timestamp', 'order_approved_at',
         'order_delivered_carrier_date', 'order_delivered_customer_date',
