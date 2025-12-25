@@ -12,7 +12,7 @@ st.set_page_config(
 # 2. Optimized Data Loading
 @st.cache_data
 def load_data():
-    df = pd.read_csv(r'clean data\final_df.csv')
+    df = pd.read_csv('clean data/final_df.csv')
     return df
 
 
